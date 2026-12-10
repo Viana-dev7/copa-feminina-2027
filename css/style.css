@@ -47,3 +47,39 @@ nav a[aria-current="page"]{
     background-color: var(--cor-destaque);
     color: var(--cor-texto);
 }
+
+
+main{
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 16px;
+}
+section{
+    background-color: var(--cor-branca);
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+}
+section h2{
+    color: var(--cor-primaria);
+    margin-bottom: 16px;
+}
+section h3{
+    color: var(--cor-primaria);
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+section p{
+    margin-bottom: 12px;
+}
+section ul{
+    margin-left: 20px;
+    margin-bottom: 16px;
+}
+section img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 16px;
+    display: block;
+}
