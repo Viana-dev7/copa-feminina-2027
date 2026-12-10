@@ -83,3 +83,25 @@ section img{
     margin-top: 16px;
     display: block;
 }
+
+
+footer{
+    background-color: var(--cor-texto);
+    color: var(--cor-branca);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    header{
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
