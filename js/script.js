@@ -15,7 +15,7 @@ if (elDias && elHoras){
         }
 
         const dias = Math.floor(diferenca / (1000 * 60 * 60 * 24 ));
-        const horas = Math.floor((diferenca % (1000 * 60 * 660 * 24)) / (1000 * 60 * 60));
+        const horas = Math.floor((diferenca % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
 
         elDias.textContent = dias;
         elHoras.textContent = String(horas).padStart(2, "0");
