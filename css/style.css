@@ -17,3 +17,33 @@ body{
     color: var(--cor-texto);
     line-height: 1.6;
 }
+
+header{
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1{
+    font-size: 1.5rem;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 16px;
+}
+nav a{
+    color: var(--cor-branca);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+nav a:hover,
+nav a[aria-current="page"]{
+    background-color: var(--cor-destaque);
+    color: var(--cor-texto);
+}
