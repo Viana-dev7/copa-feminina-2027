@@ -1,8 +1,8 @@
 
 :root{
-    --cor-primaria: #004A8D;
-    --cor-destaque: #F7941D;
-    --cor-fundo: #F4F6F9;
+    --cor-primaria: #0c3457;
+    --cor-destaque: #6ebf39;
+    --cor-fundo: #c2bebe;
     --cor-branca: #FFFFFF;
     --cor-texto: #1E293B;
 }
@@ -70,7 +70,7 @@ section{
     background-color: var(--cor-branca);
     padding: 24px;
     border-radius: 8px;
-    border: 1px solid #E2E8F0;
+    border: 1px solid #101113;
     margin-bottom: 24px;
 }
 section h2{
@@ -123,6 +123,14 @@ section img{
     letter-spacing: 1px;
 }
 
+.sobre-torneio{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: center;
+    overflow: hidden;
+}
+
 .grade-sedes{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -141,7 +149,7 @@ section img{
     background-color: var(--cor-fundo);
     padding: 16px;
     border-radius: 8px;
-    border: 1px solid #CBD5E1;
+    border: 1px solid #f8f8f8;
     transition: transform 0.2s ease;
 }
 
